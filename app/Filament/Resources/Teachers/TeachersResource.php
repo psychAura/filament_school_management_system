@@ -9,7 +9,7 @@ use App\Filament\Resources\Teachers\Pages\ViewTeachers;
 use App\Filament\Resources\Teachers\Schemas\TeachersForm;
 use App\Filament\Resources\Teachers\Schemas\TeachersInfolist;
 use App\Filament\Resources\Teachers\Tables\TeachersTable;
-use App\Models\Teachers;
+use App\Models\Teacher;
 use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;

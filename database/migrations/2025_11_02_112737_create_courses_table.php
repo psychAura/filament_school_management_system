@@ -16,6 +16,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('code')->unique();
             $table->integer('credit')->default(3);
+            $table->foreignId('teacher_id')->nullable()->constrained()->cascadeOnDelete();
             $table->timestamps();
         });
     }

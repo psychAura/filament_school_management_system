@@ -24,7 +24,11 @@ class CourseForm
                 ->relationship('students', 'name') // 'name' is the column in the courses table
                 ->preload()
                 ->searchable(),
-               
+               Select::make('teacher_id')
+                ->label('Teacher')
+                ->relationship('teachers', 'name')
+                ->searchable()
+                ->required(),
             ]);
     }
 }
