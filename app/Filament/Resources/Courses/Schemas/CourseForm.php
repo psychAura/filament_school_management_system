@@ -1,7 +1,7 @@
 <?php
 
 namespace App\Filament\Resources\Courses\Schemas;
-
+use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
@@ -19,6 +19,11 @@ class CourseForm
                     ->required()
                     ->numeric()
                     ->default(3),
+                Select::make('students')
+                ->multiple()
+                ->relationship('students', 'name') // 'name' is the column in the courses table
+                ->preload()
+                ->searchable(),
                
             ]);
     }
